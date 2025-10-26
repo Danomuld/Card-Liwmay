@@ -1,0 +1,63 @@
+@font-face {
+    font-family: snellroundhand;
+    src: url("font/snellroundhand_black.otf") format(truetype);
+}
+body {
+    height: 100hv; 
+}
+.card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card1 {
+    width: 300px;
+    height: auto;
+    text-align: center;
+    box-sizing: border-box;
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    animation: fadeIn 1s ease-in-out;
+}
+.card1 img {
+    width: 100%;
+    height: auto;
+}
+.card1 h2 {
+    font-family: snellroundhand;
+    padding: 2%;
+    font-size: 1.5rem;
+}
+.card1 p {
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.card1 button {
+    margin: 5%;
+    border: none;
+    background-color: rgb(248, 194, 177);
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.card1 button:hover {
+    transform: scale(1.1);
+}
+@media (max-width: 600px) {
+    .card {
+        width: 90%;
+        max-width: 600px;
+    }
+}
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
