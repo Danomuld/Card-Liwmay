@@ -3,7 +3,7 @@
     src: url("font/snellroundhand_black.otf") format(truetype);
 }
 body {
-    height: 100hv; 
+    height: 10hv
 }
 .card {
     display: flex;
